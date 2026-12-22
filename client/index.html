@@ -107,8 +107,22 @@
                 });
         }
     </script>
-    <!-- 100% privacy-first analytics -->
-    <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+
+    <!-- Analytics -->
+    <script src="https://swetrix.org/swetrix.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            swetrix.init('vgKw0qLWzYF1', {
+                apiURL: 'https://stats.dpope.uk/backend/v1/log',
+            })
+            swetrix.trackViews()
+        })
+    </script>
+    <noscript>
+        <img src="https://stats.dpope.uk/backend/log/noscript?pid=vgKw0qLWzYF1" alt=""
+            referrerpolicy="no-referrer-when-downgrade" />
+    </noscript>
+
 </body>
 
 </html>
